@@ -1,0 +1,28 @@
+# Copyright (c) 2026 Deepak Bhole
+# SPDX-License-Identifier: MIT
+cff-version: 1.2.0
+message: "If you use these skills in your work or teaching, please cite them as below."
+title: "Mechanical Agent Skills"
+abstract: "An open library of AI agent skills for mechanical engineering: machine element sizing, FEA, tolerance stack-up, CAD, CFD and more. Each skill runs scripts and reports its result with an independent check."
+type: software
+authors:
+  - family-names: "Bhole"
+    given-names: "Deepak"
+repository-code: "https://github.com/deepakbuildsai/mechanical-agent-skills"
+url: "https://github.com/deepakbuildsai/mechanical-agent-skills"
+license: MIT
+date-released: "2026-12-22"
+keywords:
+  - mechanical engineering
+  - AI agents
+  - agent skills
+  - engineering calculations
+  - finite element analysis
+  - CAD
+references:
+  - type: software
+    title: "mechanical-engineering-skills"
+    authors:
+      - name: "BaratiLab"
+    repository-code: "https://github.com/BaratiLab/mechanical-engineering-skills"
+    license: MIT

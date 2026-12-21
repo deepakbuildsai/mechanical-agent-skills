@@ -6,7 +6,7 @@
 
 **A chatbot tells you an answer. An agent does the work, and a good agent also shows you the check.**
 
-This repo has 18 skills that let an AI agent size shafts, run FEA, check tolerances and more, using scripts you can open, run and test yourself. It is for mechanical engineering students and working engineers.
+This is an open library of 18 **AI agent skills** for mechanical engineering. They let an agent size shafts, run FEA, check tolerances and more, using scripts you can open, run and test yourself. It is for mechanical engineering students and working engineers, and is made for any AI agent that can read files and run commands.
 
 [Quick start](#quick-start) · [Skills](#skills) · [Worked examples](examples/) · [Learning path](lessons/) · [Contribute](#contributing) · [Course](#learn-with-the-course)
 
