@@ -11,6 +11,7 @@ authors:
 repository-code: "https://github.com/deepakbuildsai/mechanical-agent-skills"
 url: "https://github.com/deepakbuildsai/mechanical-agent-skills"
 license: MIT
+version: "0.1.0"
 date-released: "2026-12-22"
 keywords:
   - mechanical engineering
