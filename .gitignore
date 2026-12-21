@@ -1,0 +1,9 @@
+.venv/
+.tools/
+__pycache__/
+*.pyc
+skill-tests/out/
+skill-tests/cache/
+skill-tests/results.json
+.env
+.DS_Store

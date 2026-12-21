@@ -1,0 +1,47 @@
+# Copyright (c) 2026 Deepak Bhole
+# SPDX-License-Identifier: MIT
+name: Report a wrong result
+description: A skill gave a number or answer that looks wrong.
+title: "[Wrong result] <skill name>: "
+labels: ["wrong result"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks. Wrong results are the most useful reports we get. Please do not include confidential company data.
+  - type: input
+    id: skill
+    attributes:
+      label: Skill
+      placeholder: e.g. machine-element-sizing
+    validations:
+      required: true
+  - type: textarea
+    id: input
+    attributes:
+      label: What you ran or asked
+      description: The command, or the prompt you gave the agent, with all inputs and units.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: got
+    attributes:
+      label: What the skill returned
+      description: Paste the output, or the relevant part of it.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected, and how you know
+      description: A hand calculation, textbook case, standard or other tool you compared against.
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      description: Operating system, Python version, and the agent you used (if any).
+      placeholder: e.g. Ubuntu 24.04, Python 3.12, and the agent you used

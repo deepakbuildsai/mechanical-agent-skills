@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 380" role="img" aria-label="AI Agents for Mechanical Engineers. Use them. Build them. Prove them right.">
+<defs><pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#1d3a5c"/></pattern></defs>
+<rect width="1280" height="380" rx="16" fill="#0d2138"/><rect width="1280" height="380" rx="16" fill="url(#g)"/>
+<g font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<text x="64" y="138" font-size="54" font-weight="700" fill="#fff">AI Agents for</text>
+<text x="64" y="202" font-size="54" font-weight="700" fill="#fff">Mechanical Engineers</text>
+<text x="64" y="262" font-size="28" fill="#ffb454">Use them. Build them. Prove them right.</text>
+<text x="64" y="312" font-size="21" fill="#b9cbe0">Open-source skills that calculate, model and check.</text>
+</g>
+<g fill="none" stroke="#8fc1f5" stroke-width="3" stroke-linejoin="round">
+<path d="M770 160H860V130H1010V110H1090V130H1150V160H1200V220H1150V250H1090V270H1010V250H860V220H770Z" fill="#14304f"/>
+<path d="M860 160V220M1010 130V250M1090 130V250M1150 160V220"/>
+</g>
+<path d="M745 190H1225" stroke="#ffb454" stroke-width="2" stroke-dasharray="22 6 5 6"/>
+<g stroke="#b9cbe0" stroke-width="1.5" fill="none"><path d="M935 130V84H965"/></g>
+<g font-family="Consolas,Menlo,monospace" font-size="19" fill="#fff"><text x="972" y="90">Ø25 mm</text><text x="985" y="322" text-anchor="middle" fill="#b9cbe0">fatigue safety factor 1.85  ✓ checked</text></g>
+</svg>

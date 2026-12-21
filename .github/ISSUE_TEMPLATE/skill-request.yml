@@ -1,0 +1,48 @@
+# Copyright (c) 2026 Deepak Bhole
+# SPDX-License-Identifier: MIT
+name: Request a skill
+description: Suggest a new skill for an engineering task.
+title: "[Skill request] "
+labels: ["skill request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check the [Skills list](https://github.com/deepakbuildsai/mechanical-agent-skills#skills) and "Planned skills" in the README first. If you want to build it yourself, say so below and see CONTRIBUTING.md.
+  - type: textarea
+    id: task
+    attributes:
+      label: The task
+      description: What do you do today by hand, in a spreadsheet or in another tool?
+      placeholder: e.g. Check a welded bracket for fatigue under a variable load.
+    validations:
+      required: true
+  - type: textarea
+    id: inputs-outputs
+    attributes:
+      label: Inputs and outputs
+      description: What information goes in, and what result should come out?
+    validations:
+      required: true
+  - type: textarea
+    id: check
+    attributes:
+      label: How would you check the answer?
+      description: Hand calculation, standard, textbook example, test data. Every skill here needs an independent check.
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: Standards or references
+      description: Codes, standards, books or papers the method comes from (optional).
+  - type: dropdown
+    id: build
+    attributes:
+      label: Would you like to build it?
+      options:
+        - "No, just suggesting it"
+        - "Yes, I'd like to open a pull request"
+        - "Maybe, with some help"
+    validations:
+      required: true
